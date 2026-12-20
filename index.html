@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DevMagic Motion Lab — کتابخانه زنده انیمیشن‌های ورود، اسکرول و هاور با کد HTML، CSS و JavaScript قابل کپی">
+  <title>DevMagic Motion Lab — انیمیشن‌ها با کد قابل کپی</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23ff6b3d'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='38' fill='%230b0b0f'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="vendor/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="lab-grain" aria-hidden="true"></div>
+  <div class="lab-scroll-progress" id="labScrollProgress" aria-hidden="true"></div>
+
+  <header class="lab-nav-wrap" id="labNavWrap">
+    <nav class="lab-nav" aria-label="ناوبری اصلی">
+      <a class="lab-brand" href="#top" dir="ltr"><span>✦</span> DevMagic <b>MOTION LAB</b></a>
+      <div class="lab-nav-links" id="labNavLinks">
+        <a href="#entrance">ورود</a>
+        <a href="#scroll">اسکرول</a>
+        <a href="#hover">هاور</a>
+        <a href="#bonus">افکت‌های تازه</a>
+      </div>
+      <div class="lab-nav-actions">
+        <button class="lab-icon-btn" id="dependencyCopy" title="کپی CDN کتابخانه‌ها" aria-label="کپی CDN کتابخانه‌ها">&lt;/&gt;</button>
+        <button class="lab-icon-btn" id="themeToggle" title="تغییر تم" aria-label="تغییر تم">☼</button>
+        <button class="lab-accent-btn" id="accentToggle" aria-expanded="false"><span></span> رنگ</button>
+        <a class="lab-nav-cta" href="#library">شروع کدها ↓</a>
+        <button class="lab-icon-btn lab-menu-btn" id="menuToggle" aria-label="منو">☰</button>
+      </div>
+      <div class="lab-accent-pop" id="accentPop" aria-hidden="true"></div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="lab-hero" id="top">
+      <div class="lab-hero-grid-bg" aria-hidden="true"></div>
+      <div class="lab-hero-orb" aria-hidden="true"></div>
+      <div class="lab-hero-watermark" dir="ltr" aria-hidden="true">MOTION</div>
+      <div class="lab-container lab-hero-layout">
+        <div class="lab-hero-copy">
+          <div class="lab-eyebrow lab-hero-item"><span></span> DEV MAGIC / MOTION LAB</div>
+          <h1>
+            <span class="lab-title-mask"><span class="lab-hero-item">حرکت،</span></span>
+            <span class="lab-title-mask"><span class="lab-hero-item lab-accent-text">با کد.</span></span>
+          </h1>
+          <h2 class="lab-hero-item">همه انیمیشن‌های سایت، زنده و قابل کپی.</h2>
+          <p class="lab-hero-item">از ورود کلمات و Timeline هیرو تا ScrollTrigger، هاور ماوس، کارت‌های سه‌بعدی و افکت‌های تازه؛ هر کدام با دموی واقعی و کد جداگانه HTML، CSS و JavaScript.</p>
+          <div class="lab-hero-buttons lab-hero-item">
+            <a class="lab-button lab-button-primary" href="#library">تماشای افکت‌ها <span>↓</span></a>
+            <button class="lab-button lab-button-ghost" id="heroDependencyCopy">کپی GSAP CDN</button>
+          </div>
+          <div class="lab-hero-meta lab-hero-item">
+            <div><strong id="motionCount">34</strong><span>افکت زنده</span></div>
+            <div><strong>03</strong><span>زبان کد</span></div>
+            <div><strong>01</strong><span>کلیک برای کپی</span></div>
+          </div>
+        </div>
+        <div class="lab-hero-visual lab-hero-item" aria-hidden="true">
+          <div class="lab-orbit lab-orbit-one"></div>
+          <div class="lab-orbit lab-orbit-two"></div>
+          <div class="lab-play-card" id="labPlayCard">
+            <div class="lab-play-glow"></div>
+            <div class="lab-play-top"><span>INTERACTION / 01</span><b>✦</b></div>
+            <div class="lab-play-icon">&lt;/&gt;</div>
+            <strong>Move your mouse</strong>
+            <p>هاور کن و حرکت را ببین</p>
+            <div class="lab-play-bottom"><span></span><span></span><span></span></div>
+          </div>
+          <div class="lab-float-badge lab-float-one"><b>60</b><span>FPS<br>MOTION</span></div>
+          <div class="lab-float-badge lab-float-two"><b>✦</b><span>GSAP<br>POWERED</span></div>
+        </div>
+      </div>
+      <a class="lab-scroll-hint" href="#library"><span>SCROLL TO EXPLORE</span><b>↓</b></a>
+    </section>
+
+    <div class="lab-marquee" aria-hidden="true"><div>HTML ✦ CSS ✦ JAVASCRIPT ✦ GSAP ✦ SCROLLTRIGGER ✦ HOVER ✦ REVEAL ✦ HTML ✦ CSS ✦ JAVASCRIPT ✦ GSAP ✦ SCROLLTRIGGER ✦ HOVER ✦ REVEAL ✦</div></div>
+
+    <section class="lab-library lab-container" id="library">
+      <div class="lab-section-head" id="entrance">
+        <div><span class="lab-kicker">COPY · PASTE · ANIMATE</span><h2>کتابخانه حرکت‌ها</h2></div>
+        <p>دمو را ببین، با Replay دوباره اجرا کن و هر زبان را جداگانه کپی کن. کدهای GSAP داخل IIFE هستند تا به بقیه صفحه نشت نکنند.</p>
+      </div>
+      <div class="lab-toolbar" id="labToolbar">
+        <div class="lab-filters" role="group" aria-label="فیلتر انیمیشن‌ها">
+          <button class="active" data-filter="all">همه <span id="allCount"></span></button>
+          <button data-filter="entrance">ورود</button>
+          <button data-filter="scroll">اسکرول</button>
+          <button data-filter="hover">هاور</button>
+          <button data-filter="bonus">تازه‌ها ✦</button>
+        </div>
+        <label class="lab-search"><span>⌕</span><input id="motionSearch" type="search" placeholder="جستجوی افکت…" aria-label="جستجوی افکت"></label>
+      </div>
+      <div class="motion-grid" id="motionGrid"></div>
+      <div class="lab-empty" id="labEmpty" hidden><b>افکتی پیدا نشد.</b><span>عبارت دیگری جستجو کن یا فیلتر را عوض کن.</span></div>
+    </section>
+
+    <section class="lab-cta lab-container">
+      <div class="lab-cta-card">
+        <div class="lab-cta-star">✦</div>
+        <span class="lab-kicker">READY WHEN YOU ARE</span>
+        <h2>یک افکت کافی نیست؟<br><em>همه را با هم بردار.</em></h2>
+        <p>کتابخانه GSAP و ScrollTrigger را یک‌جا کپی کن، بعد هر افکت را مستقیم داخل پروژه‌ات بچسبان.</p>
+        <button class="lab-button lab-button-dark" id="ctaDependencyCopy">کپی هر دو کتابخانه <span>&lt;/&gt;</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lab-footer lab-container">
+    <a class="lab-brand" href="#top" dir="ltr"><span>✦</span> DevMagic</a>
+    <p>ساخته‌شده برای حرکت‌های کوچک و تجربه‌های بزرگ.</p>
+    <a href="#top" class="lab-back-top" aria-label="بازگشت به بالا">↑</a>
+  </footer>
+
+  <div class="code-modal" id="codeModal" aria-hidden="true">
+    <div class="code-backdrop" data-close-modal></div>
+    <section class="code-dialog" role="dialog" aria-modal="true" aria-labelledby="codeTitle">
+      <header class="code-dialog-head">
+        <div><span class="lab-kicker" id="codeCategory"></span><h3 id="codeTitle"></h3></div>
+        <button class="lab-icon-btn" data-close-modal aria-label="بستن">×</button>
+      </header>
+      <div class="code-dialog-tools">
+        <div class="code-tabs" role="tablist">
+          <button class="active" data-tab="html" role="tab">HTML</button>
+          <button data-tab="css" role="tab">CSS</button>
+          <button data-tab="js" role="tab">JavaScript</button>
+        </div>
+        <div><span class="code-dependency" id="codeDependency"></span><button class="code-copy" id="modalCopy">کپی این تب</button><button class="code-copy code-copy-all" id="modalCopyAll">کپی کد کامل</button></div>
+      </div>
+      <pre class="code-pre" dir="ltr"><code id="codeContent"></code></pre>
+      <footer class="code-dialog-foot"><span id="codeHint"></span><button data-close-modal>بستن و ادامه تماشا</button></footer>
+    </section>
+  </div>
+  <div class="lab-toast" id="labToast" role="status" aria-live="polite"></div>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="motions/00-core.js"></script>
+  <script src="motions/10-entrance.js"></script>
+  <script src="motions/20-scroll.js"></script>
+  <script src="motions/30-hover.js"></script>
+  <script src="motions/40-bonus.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
